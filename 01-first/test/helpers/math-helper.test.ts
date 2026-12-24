@@ -50,4 +50,18 @@ describe('math', () => {
         //Assert
         expect(result).toBe(a / b);
     });
+
+    test('divide by zero', () => {
+        //Arragne
+        const a: number = 1;
+        const b: number = 0;
+
+        //Act
+        const result = divide(a, b);
+
+        //Assert
+        expect(result).toBe(Infinity);
+    });
+
+    
 });
