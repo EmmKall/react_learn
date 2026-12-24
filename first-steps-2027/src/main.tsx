@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { FistStepsApp } from './FirstStepsApp.tsx'
+import { FirstStepsApp } from './FirstStepsApp.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <FistStepsApp />
+    <FirstStepsApp />
   </StrictMode>
 )

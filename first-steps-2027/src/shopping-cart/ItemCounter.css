@@ -1,0 +1,12 @@
+.item-counter {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-quantity {
+    min-width: 20px;
+    text-align: center;
+}
